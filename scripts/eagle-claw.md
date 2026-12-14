@@ -2,7 +2,7 @@
 
 **Radni naslov:** The Night 8 Americans Died at Desert One
 **Thumbnail:** izgorela olupina u pustinji, tekst „ABORT“ ili „NEVER REACHED TEHRAN“
-**Dužina:** oko 1.250 reči, što je oko 8:20 pri 150 reči u minutu
+**Dužina:** oko 765 reči, što je oko 5:00 pri 150 reči u minutu (treba proširiti do ~1.200 reči za 8 min)
 
 > **Pre snimanja:** sve označeno sa **[VERIFY]** proveri u Holloway Reportu (1980, javno dostupan) i navedi izvor u opisu. Ništa u skripti nije namerno izmišljeno, ali ovo je nacrt i svaka činjenica mora da bude potvrđena.
 > Napomena: 8 poginulih su bili pripadnici posade (Air Force i Marine Corps), a ne pripadnici Delte. U skripti je tako i napisano, pazi da se ne promeni pri montaži.
@@ -134,5 +134,5 @@
 ## Kratko
 
 - **Pobednički hook:** A (77). Formula *The Impossible Claim*. Odgovara ovoj priči jer odmah ruši očekivanje: najelitnija jedinica, a prva misija ne stigne ni do cilja. Uz to nastavlja tvoj prvi video.
-- **Trajanje:** oko 8:20, isto kao prvi video.
+- **Trajanje:** oko 5:00; za 8 minuta treba dodati ~450 reči.
 - **Pre snimanja:** proveri sve [VERIFY] tačke i nađi arhivske snimke za svaki ON SCREEN blok. Gde snimka nema, koristi mapu umesto da izmišljaš.
