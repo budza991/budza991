@@ -1,0 +1,33 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#111;}
+  .t{position:relative;width:1280px;height:720px;overflow:hidden;font-family:'Bebas Neue',sans-serif;color:#efe6d2;margin-bottom:20px}
+  .mono{font-family:'Space Mono',monospace;font-weight:700;letter-spacing:4px}
+  .grain{position:absolute;inset:0;opacity:.22;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+  .vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 45%,rgba(0,0,0,.75) 100%)}
+  .tag{position:absolute;display:flex;align-items:center;gap:14px;font-size:30px}
+  .tag:before{content:"";width:18px;height:18px;background:#d8232a;display:block}
+  .bracket{position:absolute;width:70px;height:70px;border-color:#efe6d2;border-style:solid;opacity:.85}
+  .red{color:#e0262d}
+  .redbar{background:#d8232a;color:#f4ecdc;padding:4px 22px 0}
+</style></head><body><!-- B: ABORT, fotografija olupine u punom kadru -->
+<div class="t" id="B2" style="background:#0b0d0e">
+  <img src="desert-one.jpg" style="position:absolute;inset:0;width:1280px;height:720px;object-fit:cover;filter:contrast(1.15) saturate(.85) brightness(.8)">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 66% 68%,rgba(255,110,30,.28),rgba(0,0,0,.35) 70%)"></div>
+  <!-- HUD -->
+  <div class="bracket" style="left:520px;top:340px;border-width:5px 0 0 5px"></div>
+  <div class="bracket" style="left:1150px;top:340px;border-width:5px 5px 0 0"></div>
+  <div class="bracket" style="left:520px;top:560px;border-width:0 0 5px 5px"></div>
+  <div class="bracket" style="left:1150px;top:560px;border-width:0 5px 5px 0"></div>
+  <div class="mono" style="position:absolute;left:880px;top:300px;font-size:22px;background:#d8232a;padding:6px 12px">RH-53D · LOST</div>
+  <div class="tag mono" style="left:60px;top:56px">DELTA FORCE · 24 APR 1980</div>
+  <div style="position:absolute;left:0;top:0;width:620px;height:720px;background:linear-gradient(90deg,rgba(0,0,0,.7),rgba(0,0,0,0))"></div>
+  <div style="position:absolute;left:52px;bottom:58px">
+    <div style="font-size:290px;line-height:.82" class="red">ABORT</div>
+    <div class="mono" style="font-size:30px;margin-top:10px;opacity:.85">DESERT ONE · IRAN</div>
+  </div>
+  <div class="vig"></div><div class="grain"></div>
+</div>
+
+</body></html>
